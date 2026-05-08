@@ -1,0 +1,178 @@
+.cadastro-turma-content {
+    padding: 24px 48px 110px;
+}
+
+.cadastro-turma-content h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 38px;
+}
+
+.form-card {
+    width: 930px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 34px;
+    margin-bottom: 32px;
+    border: 1px solid #eee;
+}
+
+.form-card h2,
+.capacidade-card h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 32px;
+}
+
+.grid-identificacao {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 24px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.campo {
+    background: #f0f0f2;
+    border-radius: 14px;
+    padding: 12px 16px;
+}
+
+.campo label,
+.capacidade-card label {
+    display: block;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.linha-inferior {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.turno-card {
+    width: 610px;
+    margin-bottom: 0;
+}
+
+.turnos {
+    display: flex;
+    gap: 16px;
+}
+
+.turno-opcao input {
+    display: none;
+}
+
+.turno-opcao div {
+    width: 170px;
+    height: 130px;
+    background: #f0f0f2;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.turno-opcao input:checked+div {
+    border-color: #12b3e8;
+}
+
+.icone-turno {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.turno-opcao strong {
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.turno-opcao small {
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.capacidade-card {
+    width: 288px;
+    background: #f4f5f7;
+    border-radius: 14px;
+    padding: 34px 32px;
+    box-shadow: 0 14px 25px rgba(0, 0, 0, 0.12);
+}
+
+.capacidade-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 26px;
+}
+
+.capacidade-card input {
+    width: 100%;
+    height: 65px;
+    border: none;
+    outline: none;
+    border-radius: 14px;
+    background: #d1d1d1;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.acoes-form {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 256px);
+    height: 80px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 32px;
+    padding: 0 48px;
+}
+
+.btn-cancelar {
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.btn-criar {
+    width: 170px;
+    height: 55px;
+    background: #12b3e8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}

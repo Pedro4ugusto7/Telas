@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestão de Turmas</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/turmas.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="criancas.html">Crianças</a>
+                <a href="turmas.html" class="active">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar topbar-turmas">
+                <div class="buscar-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="buscarTurma" placeholder="Buscar por turma">
+                </div>
+
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="turmas-content">
+
+                <div class="turmas-header">
+                    <div>
+                        <h1>Gestão de Turmas</h1>
+                        <p>Monitore a ocupação e o desempenho das unidades de ensino.</p>
+                    </div>
+
+                    <button class="btn-nova" onclick="window.location.href='cadastrar-turma.html'">
+          + Nova Turma
+        </button>
+                </div>
+
+                <div class="cards-turmas">
+                    <div class="card-info borda-azul">
+
+                        <p>Total de Turmas</p>
+                        <h2 id="totalTurmas">--</h2>
+                    </div>
+
+                    <div class="card-info borda-preta">
+
+                        <p>Total de Alunos</p>
+                        <h2 id="totalAlunos">--</h2>
+                    </div>
+
+                    <div class="card-info borda-preta">
+
+                        <p>Média por Turma</p>
+                        <h2 id="mediaTurma">--</h2>
+                    </div>
+
+                    <div class="card-info borda-azul">
+
+                        <p>Ocupação Total (%)</p>
+                        <h2 id="ocupacaoTotal">--</h2>
+                    </div>
+                </div>
+
+                <div class="lista-turmas" id="listaTurmas">
+                    <!-- Turmas virão do backend -->
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/turmas.js"></script>
+
+</body>
+
+</html>

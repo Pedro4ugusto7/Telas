@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Professor</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/professor.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="presenca.html">Presença</a>
+                <a href="rotina.html">Rotina</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+        <main class="main">
+
+            <!-- TOPO -->
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">
+        Sair
+      </a>
+            </header>
+
+            <!-- DASHBOARD -->
+            <section class="professor-content">
+
+                <!-- TÍTULO -->
+                <div class="titulo-professor">
+                    <h1 id="nomeProfessor">Professor(a) --</h1>
+                    <p id="dataAtual">--</p>
+                </div>
+
+                <!-- CARDS -->
+                <!-- CARDS -->
+                <div class="cards-professor">
+
+                    <!-- TOTAL DE ALUNOS -->
+                    <div class="card-professor">
+
+                        <p>Total de Alunos</p>
+
+                        <h2 id="totalAlunos">--</h2>
+
+                    </div>
+
+                    <!-- PRESENÇA -->
+                    <div class="card-professor">
+
+                        <p>Presença</p>
+
+                        <h2 id="totalPresentes">--</h2>
+
+                    </div>
+
+                    <!-- ROTINAS -->
+                    <div class="card-professor">
+
+
+                        <p>Rotinas Registradas</p>
+
+                        <h2 id="totalRotinas">--</h2>
+
+                    </div>
+
+                </div>
+
+                <!-- GRID -->
+                <div class="professor-grid">
+
+                    <!-- GRÁFICO -->
+                    <div class="grafico-professor">
+
+                        <h3>Frequência Semanal</h3>
+                        <p>Média de presença por dia da semana</p>
+
+                        <div class="barras-professor">
+
+                            <div class="barra-professor">
+                                <div id="freqSeg" class="fill-professor"></div>
+                                <span>SEG</span>
+                            </div>
+
+                            <div class="barra-professor">
+                                <div id="freqTer" class="fill-professor"></div>
+                                <span>TER</span>
+                            </div>
+
+                            <div class="barra-professor">
+                                <div id="freqQua" class="fill-professor"></div>
+                                <span>QUA</span>
+                            </div>
+
+                            <div class="barra-professor">
+                                <div id="freqQui" class="fill-professor"></div>
+                                <span>QUI</span>
+                            </div>
+
+                            <div class="barra-professor">
+                                <div id="freqSex" class="fill-professor"></div>
+                                <span>SEX</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ATIVIDADES -->
+                    <aside class="atividades">
+
+                        <h2>
+                            <i data-lucide="clock"></i> Próximas Atividades
+                        </h2>
+
+                        <div id="listaAtividades">
+
+                            <p class="sem-dados-professor">
+                                Nenhuma atividade cadastrada.
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/professor.js"></script>
+
+</body>
+
+</html>

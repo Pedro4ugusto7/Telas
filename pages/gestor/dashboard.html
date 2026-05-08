@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Gestor</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/gestor.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="criancas.html">Crianças</a>
+                <a href="turmas.html">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <!-- CONTEÚDO -->
+        <main class="main">
+
+            <!-- TOPO -->
+            <header class="topbar">
+                <div></div>
+
+                <a href="../comum/logout.html" class="logout">
+                    <i data-lucide="log-out"></i> Sair
+                </a>
+            </header>
+
+            <!-- CONTEÚDO -->
+            <section class="content">
+
+                <h1>Dashboard</h1>
+                <p class="subtitle">Bem-vindo à gestão do Smart Creche hoje.</p>
+
+                <!-- CARDS -->
+                <div class="cards-dashboard">
+
+                    <div class="card-dashboard">
+                        <div>
+                            <span>CRIANÇAS</span>
+                            <h2 id="totalCriancas">--</h2>
+                        </div>
+                        <i data-lucide="smile"></i>
+                    </div>
+
+                    <div class="card-dashboard">
+                        <div>
+                            <span>TURMAS</span>
+                            <h2 id="totalTurmas">--</h2>
+                        </div>
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+
+                    <div class="card-dashboard">
+                        <div>
+                            <span>PROFESSORES</span>
+                            <h2 id="totalProfessores">--</h2>
+                        </div>
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <div class="card-dashboard">
+                        <div>
+                            <span>RESPONSÁVEIS</span>
+                            <h2 id="totalResponsaveis">--</h2>
+                        </div>
+                        <i data-lucide="users-round"></i>
+                    </div>
+
+                </div>
+
+                <!-- GRÁFICO -->
+                <div class="dashboard-baixo">
+
+                    <div class="grafico">
+                        <div class="grafico-header">
+                            <h3>Frequência Semanal</h3>
+                            <p>Média de presença por dia da semana</p>
+                        </div>
+
+                        <div class="barras">
+                            <div class="barra">
+                                <div id="freqSeg" class="fill"></div>
+                                <span>SEG</span>
+                            </div>
+
+                            <div class="barra">
+                                <div id="freqTer" class="fill"></div>
+                                <span>TER</span>
+                            </div>
+
+                            <div class="barra">
+                                <div id="freqQua" class="fill"></div>
+                                <span>QUA</span>
+                            </div>
+
+                            <div class="barra">
+                                <div id="freqQui" class="fill"></div>
+                                <span>QUI</span>
+                            </div>
+
+                            <div class="barra">
+                                <div id="freqSex" class="fill"></div>
+                                <span>SEX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="avisos-gestor">
+                        <h2>Avisos</h2>
+
+                        <div id="listaAvisosGestor">
+                            <p class="sem-avisos">Nenhum aviso cadastrado.</p>
+                        </div>
+                    </aside>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/sidebar.js"></script>
+    <script src="../../js/gestor.js"></script>
+
+</body>
+
+</html>

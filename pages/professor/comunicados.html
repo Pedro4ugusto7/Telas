@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Enviar Comunicado - Professor</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/enviar-comunicado.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="professor.html">Dashboard</a>
+                <a href="presenca.html">Presença</a>
+                <a href="rotina.html">Rotina</a>
+                <a href="comunicados.html" class="active">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="comunicado-content">
+
+                <div class="comunicado-header">
+                    <h1>Enviar Comunicado</h1>
+                    <p>Envie mensagens importantes para os pais e responsáveis.</p>
+                </div>
+
+                <form class="comunicado-card" id="formComunicado" data-perfil="professor">
+
+                    <div class="campo">
+                        <label>Destinatários</label>
+                        <select name="destinatarios" required>
+            <option value="">Selecione a Turma</option>
+          </select>
+                    </div>
+
+                    <div class="campo">
+                        <label>Título do Comunicado</label>
+                        <input type="text" name="titulo" placeholder="Ex: Aviso de Reunião de Pais" required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Mensagem</label>
+                        <textarea name="mensagem" placeholder="Escreva aqui o conteúdo da sua mensagem..." required></textarea>
+                    </div>
+
+                    <div class="acoes-comunicado">
+                        <button type="button" class="btn-rascunho" id="btnRascunho">
+            Cancelar
+          </button>
+
+                        <button type="submit" class="btn-enviar">
+            Enviar Comunicado
+          </button>
+                    </div>
+
+                </form>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/enviar-comunicado.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+.comunicado-content {
+    padding-top: 10px;
+}
+
+.comunicado-header {
+    margin-bottom: 30px;
+}
+
+.comunicado-header h1 {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.comunicado-header p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 4px;
+}
+
+.comunicado-card {
+    width: 630px;
+    background: #ffffff;
+    border-radius: 14px;
+    margin-left: 0;
+    position: relative;
+    overflow: hidden;
+    padding: 32px 34px 0;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    margin-top: 0;
+}
+
+.comunicado-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 4px;
+    height: calc(100% - 16px);
+    background: #12b3e8;
+    border-radius: 0 8px 8px 0;
+}
+
+.campo {
+    margin-bottom: 24px;
+}
+
+.campo label {
+    display: block;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    margin-bottom: 10px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 56px;
+    background: #f0f0f2;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 0 16px;
+    font-size: 16px;
+}
+
+.campo textarea {
+    width: 100%;
+    height: 310px;
+    background: #ffffff;
+    border: 1px solid #d9dee7;
+    outline: none;
+    border-radius: 10px;
+    padding: 28px 24px;
+    font-size: 16px;
+    resize: none;
+}
+
+.acoes-comunicado {
+    height: 96px;
+    background: #e9e9ea;
+    margin-left: -34px;
+    margin-right: -34px;
+    margin-top: 48px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn-rascunho {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-enviar {
+    width: 242px;
+    height: 48px;
+    border: none;
+    border-radius: 24px;
+    background: #12b3e8;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(18, 179, 232, 0.28);
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Responsável</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/responsavel.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="responsavel.html" class="active">Dashboard</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="responsavel-content">
+
+                <!-- TÍTULO -->
+                <div class="responsavel-header">
+                    <h1>Painel do Responsável</h1>
+                    <p>Acompanhe o dia da criança na creche</p>
+                </div>
+
+                <!-- CARD CRIANÇA -->
+                <div class="card-crianca">
+
+                    <div class="info-esquerda">
+
+                        <h2 id="nomeCrianca">--</h2>
+
+                        <span class="turma" id="turmaCrianca">
+            --
+          </span>
+
+                        <div class="grupo-info">
+                            <label>Professor(a)</label>
+                            <strong id="nomeProfessor">--</strong>
+                        </div>
+
+                        <div class="grupo-info">
+                            <label>Turma</label>
+                            <strong id="turmaCrianca">--</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="info-direita">
+
+                        <div class="grupo-info">
+                            <label>Idade</label>
+                            <strong id="idadeCrianca">--</strong>
+                        </div>
+
+                        <div class="grupo-info">
+                            <label>Status Atual</label>
+
+                            <div class="status-badge" id="statusAtual">
+                                --
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- STATUS -->
+                <div class="cards-status">
+
+                    <div class="status-card destaque">
+
+                        <label>Presença</label>
+
+                        <h3 id="presencaHoje">--</h3>
+                    </div>
+
+                    <div class="status-card">
+                        <label>Próximo Evento</label>
+
+                        <h3 id="proximaAtividade">--</h3>
+                    </div>
+
+                    <div class="status-card">
+                        <label> Frequência Mensal</label>
+
+                        <h3 id="frequenciaMensal">--</h3>
+                    </div>
+
+                </div>
+
+                <!-- ROTINA -->
+                <div class="rotina-hoje">
+
+                    <h2>Rotina de Hoje</h2>
+
+                    <div class="timeline" id="timelineRotina">
+
+                        <div class="sem-rotina">
+                            Nenhum registro encontrado.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/responsavel.js"></script>
+
+</body>
+
+</html>

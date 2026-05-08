@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestão de Alunos</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/criancas.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="criancas.html" class="active">Crianças</a>
+                <a href="turmas.html">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar topbar-criancas">
+                <div class="buscar-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="buscarCrianca" placeholder="Buscar por usuário">
+                </div>
+
+                <a href="../comum/logout.html" class="logout">
+  Sair
+</a>
+            </header>
+
+            <section class="criancas-content">
+
+                <div class="criancas-area">
+
+                    <div class="criancas-principal">
+
+                        <div class="criancas-header">
+                            <div>
+                                <h1>Gestão de Alunos</h1>
+                                <p><span id="totalCriancas">--</span> crianças matriculadas no período</p>
+                            </div>
+
+                            <button class="btn-novo" onclick="window.location.href='cadastrar-crianca.html'">
+              <i data-lucide="plus"></i>
+              Novo Aluno
+            </button>
+                        </div>
+
+                        <div class="lista-criancas" id="listaCriancas">
+                            <!-- Cards das crianças virão do backend -->
+                        </div>
+
+                    </div>
+
+                    <aside class="detalhes-crianca" id="detalhesCrianca">
+                        <h2>Selecione um aluno</h2>
+                        <p class="matricula">Matrícula: --</p>
+
+                        <div class="info-detalhe">
+                            <h3>Alergias conhecidas</h3>
+                            <div class="box-info">--</div>
+                        </div>
+
+                        <div class="info-detalhe">
+                            <h3>Condições médicas</h3>
+                            <div class="box-info">--</div>
+                        </div>
+
+                        <div class="info-detalhe">
+                            <h3>Observações de cuidado</h3>
+                            <div class="box-info">--</div>
+                        </div>
+                    </aside>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/sidebar.js"></script>
+    <script src="../../js/criancas.js"></script>
+
+</body>
+
+</html>

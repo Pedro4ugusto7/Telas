@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Criar Perfil de Acesso</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/cadastrar-usuario.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html" class="active">Usuários</a>
+                <a href="criancas.html">Crianças</a>
+                <a href="turmas.html">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="cadastro-content">
+
+                <h1>Criar Perfil de Acesso</h1>
+
+                <form id="formUsuario">
+
+                    <div class="form-card">
+                        <h2>Informações Pessoais</h2>
+
+                        <div class="form-grid">
+                            <div class="campo">
+                                <label>Nome Completo</label>
+                                <input type="text" name="nome" required>
+                            </div>
+
+                            <div class="campo">
+                                <label>CPF</label>
+                                <input type="text" name="cpf" required>
+                            </div>
+
+                            <div class="campo">
+                                <label>Data de Nascimento</label>
+                                <input type="date" name="dataNascimento" required>
+                            </div>
+
+                            <div class="campo">
+                                <label>Perfil de Acesso</label>
+                                <select name="perfil" required>
+                <option value="">Selecione um Perfil</option>
+                <option value="gestor">Gestor</option>
+                <option value="professor">Professor</option>
+                <option value="responsavel">Responsável</option>
+              </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <h2>Informações de Contato</h2>
+
+                        <div class="form-grid">
+                            <div class="campo">
+                                <label>E-mail Institucional</label>
+                                <input type="email" name="email" placeholder="usuario@escola.com" required>
+                            </div>
+
+                            <div class="campo">
+                                <label>Telefone / WhatsApp</label>
+                                <input type="text" name="telefone" placeholder="(00) 00000-0000" required>
+                            </div>
+
+                            <div class="campo campo-full">
+                                <label>Endereço Residencial</label>
+                                <input type="text" name="endereco" placeholder="Rua, Número, Bairro, Cidade - UF">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <h2>Informações de Acesso</h2>
+
+                        <div class="form-grid">
+                            <div class="campo">
+                                <label>Senha Provisória</label>
+                                <input type="password" name="senha" required>
+                            </div>
+
+                            <div class="campo">
+                                <label>Confirmar Senha</label>
+                                <input type="password" name="confirmarSenha" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="acoes">
+
+                        <button type="button" class="btn-cancelar" onclick="window.location.href='usuarios.html'">
+    Cancelar
+</button>
+
+                        <button type="submit" class="btn-principal">
+        Cadastrar Usuário
+    </button>
+
+                    </div>
+    </div>
+
+    </form>
+
+    </section>
+
+    </main>
+
+    </div>
+
+    <script src="../../js/sidebar.js"></script>
+    <script src="../../js/cadastrar-usuario.js"></script>
+
+</body>
+
+</html>

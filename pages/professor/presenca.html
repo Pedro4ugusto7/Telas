@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Presença</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/presenca.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="professor.html">Dashboard</a>
+                <a href="presenca.html" class="active">Presença</a>
+                <a href="rotina.html">Rotina</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="presenca-content">
+
+                <div class="presenca-header">
+                    <h1 id="nomeTurma">--</h1>
+                    <p id="dataChamada">--</p>
+                </div>
+
+                <div class="lista-alunos" id="listaAlunos">
+                    <!-- Alunos virão do backend -->
+                </div>
+
+            </section>
+
+            <footer class="barra-presenca">
+
+                <div class="resumo">
+                    <div>
+                        <span>Resumo da chamada</span>
+                        <strong id="totalPresentes">--</strong>
+                        <small>Total de Presentes</small>
+                    </div>
+
+                    <div>
+                        <span>Faltas</span>
+                        <strong id="totalFaltas" class="faltas">--</strong>
+                    </div>
+                </div>
+
+                <div class="acoes-presenca">
+                    <button type="button" class="btn-descartar" onclick="window.location.href='dashboard.html'">
+          Descartar
+        </button>
+
+                    <button type="button" class="btn-salvar" id="btnSalvarPresenca">
+          Salvar Presença
+        </button>
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/presenca.js"></script>
+
+</body>
+
+</html>

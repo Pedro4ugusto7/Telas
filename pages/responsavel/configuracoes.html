@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Configurações</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/configuracoes.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="responsavel.html">Dashboard</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html" class="active">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="config-content">
+                <h1>Configurações do Perfil</h1>
+
+                <form id="formConfiguracoes" data-perfil="responsavel">
+
+                    <div class="card perfil-card">
+                        <h2>Informações Pessoais</h2>
+                        <p>Atualize seus dados básicos e foto de identificação.</p>
+
+                        <div class="grid-2">
+                            <div class="campo">
+                                <label>Nome Completo</label>
+                                <input type="text" name="nome">
+                            </div>
+
+                            <div class="campo">
+                                <label>E-mail Profissional</label>
+                                <input type="email" name="email">
+                            </div>
+
+                            <div class="campo">
+                                <label>Telefone / WhatsApp</label>
+                                <input type="text" name="telefone">
+                            </div>
+
+                            <div class="campo">
+                                <label>Cargo</label>
+                                <input type="text" name="cargo" value="Responsável" readonly>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="config-grid">
+
+                        <div class="card seguranca-card">
+                            <h2>Segurança</h2>
+                            <p>Gerencie sua senha e acessos à plataforma.</p>
+
+                            <div class="campo">
+                                <label>Senha Atual</label>
+                                <input type="password" name="senhaAtual">
+                            </div>
+
+                            <div class="campo">
+                                <label>Nova Senha</label>
+                                <input type="password" name="novaSenha" placeholder="Mínimo 8 caracteres">
+                            </div>
+
+                            <div class="campo">
+                                <label>Confirmar Nova Senha</label>
+                                <input type="password" name="confirmarSenha" placeholder="Repita a nova senha">
+                            </div>
+                        </div>
+
+                        <div class="card notificacoes-card">
+                            <h2>Notificações</h2>
+                            <p>Defina quais avisos você deseja receber no aplicativo.</p>
+
+                            <div class="notificacao-item">
+                                <div>
+                                    <strong>Mensagens</strong>
+                                    <span>Novos chats e avisos individuais.</span>
+                                </div>
+
+                                <label class="switch">
+                <input type="checkbox" name="notificacoes" checked>
+                <span></span>
+              </label>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="acoes-config">
+                        <button type="button" class="btn-cancelar" onclick="history.back()">Cancelar</button>
+                        <button type="submit" class="btn-salvar">Salvar Alterações</button>
+                    </div>
+
+                </form>
+            </section>
+        </main>
+
+    </div>
+
+    <script src="../../js/configuracoes.js"></script>
+</body>
+
+</html>

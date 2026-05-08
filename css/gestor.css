@@ -1,0 +1,259 @@
+.content {
+    padding: 28px 32px;
+}
+
+.content h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #4b5563;
+    margin-bottom: 32px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 64px;
+}
+
+.card {
+    height: 138px;
+    background: #e8ebef;
+    border-radius: 14px;
+    padding: 26px 28px;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 4px;
+    height: calc(100% - 16px);
+    background: #08aeea;
+    border-radius: 0 8px 8px 0;
+}
+
+.card span {
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 800;
+    color: #111;
+}
+
+.card h2 {
+    margin-top: 10px;
+    font-size: 38px;
+    font-weight: 800;
+    color: #000;
+}
+
+.card i {
+    position: absolute;
+    top: 25px;
+    right: 24px;
+    width: 24px;
+    height: 24px;
+    color: #000;
+    stroke-width: 2.4;
+}
+
+.grafico {
+    width: 100%;
+    height: 430px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px 32px;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.grafico h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 3px;
+}
+
+.grafico p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.grafico-header {
+    margin-bottom: 20px;
+}
+
+.grafico-header h3 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.grafico-header p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.barras {
+    margin-top: 64px;
+    height: 230px;
+    display: flex;
+    align-items: flex-end;
+    gap: 0;
+}
+
+.barra {
+    width: 128px;
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.barra::before {
+    content: "";
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+    width: 100%;
+    height: 210px;
+    background: #c5ccd8;
+    border-radius: 16px 16px 0 0;
+}
+
+.barra {
+    flex: 1;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.fill {
+    width: 100%;
+    height: 0;
+    background: transparent;
+    border-radius: 16px 16px 0 0;
+    transition: 0.3s;
+}
+
+.barra span {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #94a3b8;
+    font-weight: 800;
+    position: relative;
+    z-index: 3;
+}
+
+@media (max-width: 1200px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.cards-dashboard {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 64px;
+}
+
+.card-dashboard {
+    height: 138px;
+    background: #e8ebef;
+    border-radius: 14px;
+    padding: 26px 28px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.card-dashboard::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 4px;
+    height: calc(100% - 16px);
+    background: #08aeea;
+    border-radius: 0 8px 8px 0;
+}
+
+.card-dashboard span {
+    font-size: 13px;
+    font-weight: 800;
+    color: #111;
+}
+
+.card-dashboard h2 {
+    margin-top: 12px;
+    font-size: 38px;
+    font-weight: 800;
+    color: #000;
+}
+
+.card-dashboard i {
+    width: 24px;
+    height: 24px;
+    color: #000;
+    stroke-width: 2.4;
+}
+
+.dashboard-baixo {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 36px;
+    align-items: stretch;
+}
+
+.avisos-gestor {
+    min-height: 430px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 34px 32px;
+    border-left: 4px solid #12b3e8;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.avisos-gestor h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 34px;
+}
+
+.aviso-item {
+    margin-bottom: 28px;
+}
+
+.aviso-item h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.aviso-item p {
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.4;
+}
+
+.sem-avisos {
+    font-size: 14px;
+    color: #6b7280;
+}

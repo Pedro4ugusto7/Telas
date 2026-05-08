@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Comunicados da Creche</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/comunicados-responsavel.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="responsavel.html">Dashboard</a>
+                <a href="comunicados.html" class="active">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="comunicados-content">
+
+                <div class="comunicados-header">
+                    <h1>Comunicados da Creche</h1>
+                    <p>Mensagens enviadas por gestor e professores</p>
+                </div>
+
+                <div id="listaComunicados" class="lista-comunicados">
+                    <div class="sem-dados">
+                        Nenhum comunicado encontrado.
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/comunicados-responsavel.js"></script>
+
+</body>
+
+</html>

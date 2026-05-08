@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestão de Usuários</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/gestor.css">
+    <link rel="stylesheet" href="../../css/usuarios.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html" class="active">Usuários</a>
+                <a href="criancas.html">Crianças</a>
+                <a href="turmas.html">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar topbar-usuarios">
+                <div class="buscar-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="buscarUsuario" placeholder="Buscar por usuário">
+                </div>
+
+                <a href="../comum/logout.html" class="logout">Sair</a>
+                </a>
+            </header>
+
+            <section class="usuarios-content">
+
+                <div class="usuarios-header">
+                    <div>
+                        <span>ADMINISTRAÇÃO</span>
+                        <h1>Gestão de Usuários</h1>
+                    </div>
+
+                    <button class="btn-cadastrar" onclick="window.location.href='cadastrar-usuario.html'">
+  <i data-lucide="plus"></i>
+  Cadastrar Novo Usuário
+</button>
+                </div>
+
+                <div class="cards-usuarios">
+                    <div class="card-usuario destaque">
+                        <p>Total de Usuários</p>
+                        <h2 id="totalUsuarios">--</h2>
+                    </div>
+
+                    <div class="card-usuario">
+                        <p>Professores</p>
+                        <h2 id="totalProfessores">--</h2>
+                    </div>
+
+                    <div class="card-usuario">
+                        <p>Responsáveis</p>
+                        <h2 id="totalResponsaveis">--</h2>
+                    </div>
+                </div>
+
+                <div class="lista-box">
+                    <h2>Lista de Integrantes</h2>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>NOME</th>
+                                <th>EMAIL</th>
+                                <th>CPF</th>
+                                <th>PERFIL</th>
+                                <th>AÇÕES</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tabelaUsuarios">
+                            <!-- Dados virão do backend -->
+                        </tbody>
+                    </table>
+
+                    <div class="pagination">
+                        <button id="prevPage" class="page-arrow">‹</button>
+
+                        <div id="pageNumbers" class="page-numbers"></div>
+
+                        <button id="nextPage" class="page-arrow">›</button>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/sidebar.js"></script>
+    <script src="../../js/usuarios.js"></script>
+
+</body>
+
+</html>

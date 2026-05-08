@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+.logout-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logout-card {
+    width: 420px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 50px 40px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    color: #0fb3e8;
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.logout-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.btn-sair {
+    width: 100%;
+    height: 60px;
+    background: #12b3e8;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-sair:hover {
+    background: #0aa5d8;
+}
+
+.btn-cancelar {
+    width: 100%;
+    height: 55px;
+    background: #e5e7eb;
+    border: none;
+    border-radius: 30px;
+    color: #374151;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.linha {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 25px 0;
+}
+
+.seguranca {
+    font-size: 13px;
+    color: #9ca3af;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.seguranca i {
+    width: 16px;
+    height: 16px;
+}

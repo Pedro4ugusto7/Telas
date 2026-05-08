@@ -1,0 +1,101 @@
+.cadastro-content {
+    padding: 18px 32px 110px;
+}
+
+.cadastro-content h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 38px;
+}
+
+.form-card {
+    width: 960px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 34px 32px 32px;
+    margin-bottom: 32px;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.form-card h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 32px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.campo {
+    height: 59px;
+    background: #f0f0f2;
+    border-radius: 8px;
+    padding: 10px 16px;
+}
+
+.campo-full {
+    grid-column: span 2;
+}
+
+.campo label {
+    display: block;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 7px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #111;
+}
+
+.campo select {
+    cursor: pointer;
+}
+
+.acoes-form {
+    width: calc(100% - 256px);
+    height: 72px;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 36px;
+    padding: 0 24px;
+}
+
+.btn-cancelar {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.btn-salvar {
+    width: 224px;
+    height: 48px;
+    border: none;
+    border-radius: 7px;
+    background: #12b3e8;
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(18, 179, 232, 0.25);
+}

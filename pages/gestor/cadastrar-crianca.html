@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Matrícula</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/cadastrar-crianca.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR (SEM ÍCONES) -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="criancas.html" class="active">Crianças</a>
+                <a href="turmas.html">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <!-- TOPO (SEM ÍCONE) -->
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="matricula-content">
+
+                <h1>Formulário de Matrícula</h1>
+
+                <form id="formCrianca">
+
+                    <!-- DADOS DA CRIANÇA -->
+                    <div class="topo-matricula">
+
+                        <!-- DADOS DA CRIANÇA -->
+                        <div class="card-form dados-crianca-card">
+
+                            <h2>Dados da Criança</h2>
+
+                            <div class="grid-2">
+
+                                <div class="campo full">
+                                    <label>Nome Completo</label>
+                                    <input type="text" name="nome" placeholder="Digite o nome da criança" required>
+                                </div>
+
+                                <div class="campo">
+                                    <label>Data de Nascimento</label>
+                                    <input type="date" name="dataNascimento" required>
+                                </div>
+
+                                <div class="campo">
+                                    <label>Gênero</label>
+                                    <select name="genero" required>
+                    <option value="">Selecione...</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                </select>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- DADOS ESCOLARES -->
+                        <div class="card-form lado">
+
+                            <h2>Dados Escolares</h2>
+
+                            <div class="campo">
+                                <label>Turma Destino</label>
+                                <select name="turma" required>
+                <option value="">Selecione a turma...</option>
+            </select>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- SAÚDE -->
+                    <div class="card-form">
+
+                        <h2>Informações de Saúde</h2>
+
+                        <div class="campo full">
+                            <label>Alergias Alimentares ou Medicamentosas</label>
+                            <textarea name="alergias" placeholder="Descreva se houver alergias relevantes..."></textarea>
+                        </div>
+
+                        <div class="campo full">
+                            <label>Medicamentos de Uso Contínuo</label>
+                            <textarea name="medicamentos" placeholder="Informe dosagem e horários caso necessário..."></textarea>
+                        </div>
+
+                    </div>
+
+                    <!-- RESPONSÁVEL -->
+                    <div class="card-form">
+
+                        <h2>Responsável Legal</h2>
+
+                        <div class="campo full">
+                            <input type="text" name="responsavel" placeholder="Buscar por nome ou CPF do responsável...">
+                        </div>
+
+                        <p class="obs">
+                            Caso o responsável não possua cadastro, clique em "Cadastrar Novo" nas configurações.
+                        </p>
+
+                    </div>
+
+                    <!-- BOTÕES -->
+                    <div class="acoes">
+
+                        <button type="button" class="btn-voltar" onclick="window.location.href='criancas.html'">
+    Cancelar
+</button>
+
+                        <button type="submit" class="btn-principal">
+        Finalizar Matrícula
+    </button>
+
+                    </div>
+
+    </div>
+
+    </form>
+
+    </section>
+
+    </main>
+
+    </div>
+
+    <script src="../../js/cadastrar-crianca.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Nova Turma</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/cadastrar-turma.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="usuarios.html">Usuários</a>
+                <a href="criancas.html">Crianças</a>
+                <a href="turmas.html" class="active">Turmas</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="cadastro-turma-content">
+
+                <h1>Cadastrar Nova Turma</h1>
+
+                <form id="formTurma">
+
+                    <div class="form-card">
+                        <h2>Identificação da Turma</h2>
+
+                        <div class="grid-identificacao">
+                            <div class="campo nome-turma">
+                                <label>Nome da Turma</label>
+                                <input type="text" name="nomeTurma" placeholder="Ex: Maternal II - B" required>
+                            </div>
+
+                            <div class="campo">
+                                <label>Série/Nível</label>
+                                <select name="serieNivel" required>
+                <option value="">Selecione</option>
+              </select>
+                            </div>
+
+                            <div class="campo">
+                                <label>Ano Letivo</label>
+                                <select name="anoLetivo" required>
+                <option value="2025">2025</option>
+                <option value="2026">2026</option>
+              </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <h2>Atribuições</h2>
+
+                        <div class="grid-2">
+                            <div class="campo">
+                                <label>Professor Regente</label>
+                                <select name="professorRegente" required>
+                <option value="">Selecione um professor</option>
+              </select>
+                            </div>
+
+                            <div class="campo">
+                                <label>Sala de Aula</label>
+                                <select name="salaAula" required>
+                <option value="">Selecione uma sala</option>
+              </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="linha-inferior">
+
+                        <div class="form-card turno-card">
+                            <h2>Turno</h2>
+
+                            <div class="turnos">
+                                <label class="turno-opcao">
+                <input type="radio" name="turno" value="manha" required>
+                <div>
+                  <span class="icone-turno">☼</span>
+                  <strong>Manhã</strong>
+                  <small>07:30 - 12:30</small>
+                </div>
+              </label>
+
+                                <label class="turno-opcao">
+                <input type="radio" name="turno" value="tarde">
+                <div>
+                  <span class="icone-turno">☀</span>
+                  <strong>Tarde</strong>
+                  <small>13:30 - 18:30</small>
+                </div>
+              </label>
+
+                                <label class="turno-opcao">
+                <input type="radio" name="turno" value="integral">
+                <div>
+                  <span class="icone-turno">▣</span>
+                  <strong>Integral</strong>
+                  <small>07:30 - 18:30</small>
+                </div>
+              </label>
+                            </div>
+                        </div>
+
+                        <div class="capacidade-card">
+                            <h2>Capacidade</h2>
+
+                            <p>Defina o limite máximo de alunos para garantir a qualidade do ensino.</p>
+
+                            <label>Limite de Vagas</label>
+                            <input type="number" name="limiteVagas" value="20" min="1" required>
+                        </div>
+
+                    </div>
+
+                    <div class="acoes">
+
+                        <button type="button" class="btn-cancelar" onclick="window.location.href='turmas.html'">
+    Cancelar
+</button>
+
+                        <button type="submit" class="btn-principal">
+        Cadastrar Turma
+    </button>
+
+                    </div>
+    </div>
+
+    </form>
+
+    </section>
+
+    </main>
+
+    </div>
+
+    <script src="../../js/cadastrar-turma.js"></script>
+
+</body>
+
+</html>

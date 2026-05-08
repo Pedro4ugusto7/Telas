@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Rotina</title>
+
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/rotina.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Smart Creche</h2>
+                <span>Gestão Escolar</span>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="presenca.html">Presença</a>
+                <a href="rotina.html" class="active">Rotina</a>
+                <a href="comunicados.html">Comunicados</a>
+                <a href="configuracoes.html">Configurações</a>
+            </nav>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <a href="../comum/logout.html" class="logout">Sair</a>
+            </header>
+
+            <section class="rotina-content">
+
+                <div class="rotina-header">
+                    <h1>Registro de Rotina</h1>
+                    <p id="infoTurma">--</p>
+                </div>
+
+                <div class="rotina-layout">
+
+                    <aside class="lista-criancas-rotina" id="listaCriancasRotina">
+                        <div class="sem-crianca">Nenhuma criança encontrada.</div>
+                    </aside>
+
+                    <form class="form-rotina" id="formRotina">
+
+                        <div class="relatorio-header">
+                            <h2>Relatório de <strong id="nomeCriancaSelecionada">--</strong></h2>
+                            <p>Registro diário do período matutino</p>
+                        </div>
+
+                        <div class="linha-rotina-dupla">
+
+                            <div class="rotina-card">
+                                <h3>Alimentação</h3>
+
+                                <label>O que comeu?</label>
+                                <input type="text" name="alimentacao" placeholder="Ex: Arroz, feijão e frango desfiado">
+                            </div>
+
+                            <div class="rotina-card">
+                                <h3>Evacuação</h3>
+
+                                <div class="evacuacao-linha">
+
+                                    <div class="opcoes-box">
+                                        <label>Evacuou?</label>
+
+                                        <div class="opcoes-evacuacao">
+                                            <label class="opcao-radio">
+                    <input type="radio" name="evacuou" value="sim">
+                    <span>Sim</span>
+                </label>
+
+                                            <label class="opcao-radio">
+                    <input type="radio" name="evacuou" value="nao">
+                    <span>Não</span>
+                </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="quantidade-box">
+                                        <label>Quantidade de vezes</label>
+
+                                        <input type="number" name="quantidadeEvacuacao" min="0" placeholder="0">
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="rotina-card">
+                            <h3>Sono</h3>
+
+                            <div class="grid-sono">
+                                <div>
+                                    <label>Início</label>
+                                    <input type="time" name="sonoInicio">
+                                </div>
+
+                                <div>
+                                    <label>Fim</label>
+                                    <input type="time" name="sonoFim">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="linha-atividades">
+
+                            <div class="rotina-card atividade-card">
+                                <h3>Atividades</h3>
+
+                                <label>Atividade do dia</label>
+
+                                <input type="text" name="atividades" placeholder="Ex: Pintar, Ler ...">
+                            </div>
+
+                            <div class="rotina-card aprendizado-card">
+                                <h3>Nível de Aprendizado</h3>
+
+                                <div class="estrelas-aprendizado">
+                                    <button type="button" class="estrela">★</button>
+                                    <button type="button" class="estrela">★</button>
+                                    <button type="button" class="estrela">★</button>
+                                    <button type="button" class="estrela">★</button>
+                                    <button type="button" class="estrela">★</button>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="acoes-rotina">
+                            <button type="button" class="btn-rascunho" id="btnRascunho">
+                                Salvar Rascunho
+                            </button>
+
+                            <button type="submit" class="btn-registro">
+                                Salvar Registro
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/rotina.js"></script>
+
+</body>
+
+</html>

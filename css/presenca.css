@@ -1,0 +1,164 @@
+.presenca-content {
+    padding: 16px 32px 120px;
+    background: #f5f5f5;
+    min-height: calc(100vh - 68px);
+}
+
+.presenca-header {
+    margin-bottom: 4px;
+}
+
+.presenca-header h1 {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.presenca-header p {
+    font-size: 14px;
+}
+
+.lista-alunos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 52px 24px;
+}
+
+.card-aluno {
+    height: 156px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 24px;
+    position: relative;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.card-aluno.ativo::before {
+    content: "";
+    width: 4px;
+    height: calc(100% - 14px);
+    background: #12b3e8;
+    position: absolute;
+    left: 0;
+    top: 7px;
+    border-radius: 0 8px 8px 0;
+}
+
+.card-aluno h2 {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.card-aluno p {
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.botoes-chamada {
+    display: flex;
+    gap: 12px;
+    margin-top: 26px;
+    justify-content: center;
+}
+
+.botoes-chamada button {
+    height: 52px;
+    border-radius: 12px;
+    padding: 0 22px;
+    border: 2px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.botoes-chamada button.presente.ativo {
+    background: #4ade80;
+    border-color: #4ade80;
+}
+
+.botoes-chamada button.ausente.ativo {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: #fff;
+}
+
+.card-aluno.inativo {
+    opacity: 0.45;
+}
+
+.barra-presenca {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 256px);
+    height: 100px;
+    background: #ffffff;
+    border-top: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+}
+
+.resumo {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.resumo span {
+    display: block;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.resumo strong {
+    font-size: 32px;
+    color: #12b3e8;
+}
+
+.resumo strong.faltas {
+    color: #94a3b8;
+}
+
+.resumo small {
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+.acoes-presenca {
+    display: flex;
+    gap: 28px;
+}
+
+.btn-descartar {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.btn-salvar {
+    width: 250px;
+    height: 56px;
+    border: none;
+    border-radius: 28px;
+    background: #12b3e8;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(18, 179, 232, 0.28);
+}
+
+.sem-dados {
+    grid-column: span 3;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 700;
+}

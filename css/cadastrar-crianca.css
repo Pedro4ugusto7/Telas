@@ -1,0 +1,141 @@
+.matricula-content {
+    padding: 24px 32px 100px;
+}
+
+.topo-matricula {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 26px;
+}
+
+.topo-matricula .card-form {
+    margin-bottom: 0;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.card-form {
+    width: 800px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 26px;
+    border: 1px solid #eee;
+}
+
+.card-form.lado {
+    right: 32px;
+    top: 130px;
+    width: 420px;
+    min-height: 240px;
+}
+
+.card-form h2 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo {
+    background: #ededf0;
+    border-radius: 12px;
+    padding: 12px 14px;
+}
+
+.campo.full {
+    grid-column: span 2;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+}
+
+textarea {
+    resize: none;
+    height: 70px;
+}
+
+.obs {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #555;
+}
+
+.acoes {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 256px);
+    height: 80px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 0 30px;
+}
+
+.btn-voltar {
+    background: #e5e7eb;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-salvar {
+    background: #12b3e8;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.card-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.card-form h2 {
+    margin-bottom: 10px;
+}
+
+.campo {
+    padding: 14px 16px;
+}
+
+textarea {
+    height: 90px;
+    margin-top: 4px;
+}

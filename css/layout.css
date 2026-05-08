@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #000;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 256px;
+    height: 100vh;
+    background: #f3f8fd;
+    padding: 28px 16px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.logo-area h2 {
+    color: #08aeea;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.logo-area span {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #000;
+}
+
+.sidebar nav {
+    margin-top: 42px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a {
+    height: 46px;
+    padding: 0 18px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.sidebar nav a.active {
+    background: #e7eef6;
+    color: #08aeea;
+    font-weight: 700;
+    border-right: 3px solid #08aeea;
+}
+
+.main {
+    margin-left: 256px;
+    width: calc(100% - 256px);
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.topbar {
+    height: 68px;
+    border-bottom: 1px solid #eeeeee;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 26px;
+}
+
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.acoes {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: calc(100% - 256px);
+    height: 84px;
+    background: #ffffff;
+    border-top: 1px solid #ececec;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+    padding: 0 32px;
+    z-index: 100;
+}
+
+.btn-cancelar {
+    min-width: 140px;
+    height: 48px;
+    border: none;
+    border-radius: 16px;
+    background: #e5e7eb;
+    color: #111827;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-cancelar:hover {
+    background: #d9dde3;
+}
+
+.btn-principal {
+    min-width: 220px;
+    height: 48px;
+    border: none;
+    border-radius: 16px;
+    background: #12b3e8;
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(18, 179, 232, 0.25);
+    transition: 0.2s;
+}
+
+.btn-principal:hover {
+    transform: translateY(-1px);
+    background: #0ea5d9;
+}

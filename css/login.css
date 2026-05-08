@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #ffffff;
+    color: #242424;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    color: #0fb3e8;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 26px;
+}
+
+.login-card {
+    width: 480px;
+    min-height: 555px;
+    background-color: #ffffff;
+    border-radius: 0 0 22px 22px;
+    padding: 55px 56px 44px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 34px;
+}
+
+.campo {
+    margin-bottom: 26px;
+}
+
+.campo label {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #4c4f58;
+    margin-bottom: 9px;
+}
+
+.input-box {
+    width: 100%;
+    height: 55px;
+    background-color: #f1f1f3;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.input-box i {
+    width: 23px;
+    height: 23px;
+    color: #747b8a;
+    margin-right: 12px;
+}
+
+.input-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #4b5563;
+}
+
+.input-box input::placeholder {
+    color: #788292;
+}
+
+.btn-olho {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+.btn-olho i {
+    margin-right: 0;
+}
+
+.btn-entrar {
+    width: 100%;
+    height: 68px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 34px;
+    background-color: #12b3e8;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-entrar:hover {
+    background-color: #0aa5d8;
+}
+
+.linha {
+    height: 1px;
+    background-color: #eeeeee;
+    margin: 32px 0;
+}
+
+.contato {
+    text-align: center;
+    font-size: 14px;
+    color: #4e5663;
+}
+
+.contato a {
+    color: #004487;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.contato a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .login-card {
+        width: 90%;
+        padding: 45px 30px 38px;
+    }
+    .logo {
+        font-size: 30px;
+    }
+    .login-card h2 {
+        font-size: 26px;
+    }
+}
